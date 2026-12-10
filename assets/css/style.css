@@ -77,7 +77,7 @@ a:hover { text-decoration: underline; }
 h1, h2, h3 { font-family: var(--font-head); color: var(--heading); text-transform: uppercase; line-height: 1.05; }
 .name { font-size: clamp(3rem, 7vw, 5.5rem); font-weight: 700; margin: 0 0 .5rem; }
 .name .accent { color: var(--brand); }
-.subheading { font-family: var(--font-head); font-size: 1.4rem; text-transform: uppercase; font-weight: 500; margin: 0 0 2.5rem; }
+.subheading { font-family: var(--font-head); font-size: 1.4rem; font-weight: 500; margin: 0 0 2.5rem; }
 h2 { font-size: 3.4rem; font-weight: 700; margin: 0 0 2.5rem; }
 h3 { font-size: 1.7rem; font-weight: 700; margin: 0 0 .3rem; }
 .subhead { font-size: 1.5rem; color: var(--brand-dark); margin: 2.25rem 0 1rem; }
@@ -213,4 +213,3 @@ h3 { font-size: 1.7rem; font-weight: 700; margin: 0 0 .3rem; }
 /* Keep long words and e-mail addresses from widening the page */
 .section-inner, .entry-main, .project-body { min-width: 0; overflow-wrap: anywhere; }
 .name { overflow-wrap: break-word; }
-.subheading a { text-transform: none; }
