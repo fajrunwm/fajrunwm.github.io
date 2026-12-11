@@ -214,5 +214,5 @@ h3 { font-size: 1.7rem; font-weight: 700; margin: 0 0 .3rem; }
 .section-inner, .entry-main, .project-body { min-width: 0; overflow-wrap: anywhere; }
 .name { overflow-wrap: break-word; }
 .subheading { display: flex; flex-wrap: wrap; column-gap: 1.6rem; row-gap: .3rem; }
-.contact-item { white-space: nowrap; }
-.contact-item i { color: var(--brand); width: 1.1em; text-align: center; margin-right: .3rem; font-size: .9em; }
+.contact-item { display: inline-flex; align-items: baseline; white-space: nowrap; }
+.contact-item i { flex: none; color: var(--brand); width: 1.1em; text-align: center; margin-right: .15rem; font-size: .9em; }
