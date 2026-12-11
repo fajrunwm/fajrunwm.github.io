@@ -123,34 +123,36 @@
         <article class="project">
           <div class="project-num">3.</div>
           <div class="project-body">
-            <h3>Sand dune health mapping in Parangtritis</h3>
-            <p class="meta">Parangtritis Geomaritime Science Park, Geospatial Information Agency (BIG) · 2017–2022</p>
-            <figure class="project-fig"><img width="1400" height="590" src="assets/img/projects/sand_dunes.jpg" alt="Condition of the Parangtritis sand dunes" loading="lazy" data-zoom></figure>
+            <h3>Spatial Bayesian modelling of COVID-19 risk in Italy</h3>
+            <p class="meta">University College London · group project · 2024</p>
+            <figure class="project-fig"><img width="770" height="475" src="assets/img/projects/italy_covid_risk.jpg" alt="Posterior relative risk of COVID-19 and its significance for mainland Italian provinces" loading="lazy" data-zoom></figure>
             <p>
-              The Parangtritis dunes are among the few active barchan dunes in the tropics, threatened by land-use change and sand mining. I led their
-              monitoring and preservation: regular fixed-wing UAV photography with integrated ground control points, and dune health maps built from five
-              physical factors (aeolian landform variation, wind barriers, sand composition, grain size and sand transport). The framework supports
-              preservation led by the local government and the Yogyakarta Sultanate.
+              Which Italian provinces had more COVID-19 cases than their population would predict? We fitted a Bayesian <strong>ICAR Poisson</strong> model
+              in <strong>Stan</strong> to confirmed cases in the mainland provinces (NUTS3), with expected counts as the offset, night-time lights and
+              unemployment as covariates, and a spatial random effect that borrows strength from neighbouring provinces. The posterior relative risks
+              show a significantly high-risk belt across the north, from Piemonte and Lombardia to Emilia-Romagna, and significantly lower risk through
+              the centre and south.
             </p>
-            <p class="tags">UAV photogrammetry · GCP · remote sensing · GIS</p>
+            <p class="tags">R · Stan (rstan, geostan) · ICAR · disease mapping</p>
           </div>
         </article>
 
         <article class="project">
           <div class="project-num">4.</div>
           <div class="project-body">
-            <h3>Cluster analysis of e-scooter accidents in London, 2018–2022</h3>
-            <p class="meta">University College London · 2023</p>
-            <figure class="project-fig"><img width="1570" height="391" src="assets/img/projects/escooter_lisa.jpg" alt="LISA cluster maps of e-scooter accidents by London ward with queen, rook and KNN weights" loading="lazy" data-zoom></figure>
+            <h3>Hazard mapping with hexagonal bins</h3>
+            <p class="meta">QGIS portfolio · 2024</p>
+            <div class="fig-row">
+              <figure class="project-fig"><img width="1600" height="1131" src="assets/img/projects/seismic_hexbin.jpg" alt="Earthquake frequency and volcanoes in Indonesia" loading="lazy" data-zoom></figure>
+              <figure class="project-fig"><img width="1600" height="1131" src="assets/img/projects/sea_fire.jpg" alt="Fire hazard in mainland Southeast Asia" loading="lazy" data-zoom></figure>
+            </div>
             <p>
-              Do e-scooter accidents cluster, or happen at random? I took the Department for Transport's road-accident records, kept the
-              <strong>2,532 e-scooter accidents</strong> inside Greater London and counted them for each of its 633 wards. Global <strong>Moran's I</strong>
-              is about 0.48 whether neighbours are defined by queen or rook contiguity or by the 8 nearest wards, so the pattern is clearly clustered.
-              Local <strong>LISA</strong> maps then show a stable high–high hotspot in central London, surrounded by low–low wards on the outskirts.
-              The workflow can be reused for mobility risk profiling and route safety analytics.
+              Two maps that turn dense point data into readable hazard surfaces. <strong>Seismic hazard in Indonesia</strong> counts earthquakes in 0.25°
+              hexagons on a logarithmic scale and overlays volcanoes to show how subduction zones follow the volcanic arc.
+              <strong>Fire hazard in mainland Southeast Asia</strong> bins a 48-hour snapshot of NASA FIRMS (MODIS) hotspots, highlighting the most extreme
+              thermal clusters in Myanmar and Cambodia.
             </p>
-            <p class="links"><a href="https://github.com/fajrunwm/escooter"><i class="fa-brands fa-github"></i> Code (GitHub)</a></p>
-            <p class="tags">Python · PySAL (esda, libpysal, splot) · Moran's I · LISA</p>
+            <p class="tags">QGIS · hexagonal gridding · NASA FIRMS</p>
           </div>
         </article>
 
@@ -177,45 +179,6 @@
         <article class="project">
           <div class="project-num">6.</div>
           <div class="project-body">
-            <h3>Hazard mapping with hexagonal bins</h3>
-            <p class="meta">QGIS portfolio · 2024</p>
-            <div class="fig-row">
-              <figure class="project-fig"><img width="1600" height="1131" src="assets/img/projects/seismic_hexbin.jpg" alt="Earthquake frequency and volcanoes in Indonesia" loading="lazy" data-zoom></figure>
-              <figure class="project-fig"><img width="1600" height="1131" src="assets/img/projects/sea_fire.jpg" alt="Fire hazard in mainland Southeast Asia" loading="lazy" data-zoom></figure>
-            </div>
-            <p>
-              Two maps that turn dense point data into readable hazard surfaces. <strong>Seismic hazard in Indonesia</strong> counts earthquakes in 0.25°
-              hexagons on a logarithmic scale and overlays volcanoes to show how subduction zones follow the volcanic arc.
-              <strong>Fire hazard in mainland Southeast Asia</strong> bins a 48-hour snapshot of NASA FIRMS (MODIS) hotspots, highlighting the most extreme
-              thermal clusters in Myanmar and Cambodia.
-            </p>
-            <p class="tags">QGIS · hexagonal gridding · NASA FIRMS</p>
-          </div>
-        </article>
-
-        <article class="project">
-          <div class="project-num">7.</div>
-          <div class="project-body">
-            <h3>Rapid UAV mapping of earthquake-affected settlements</h3>
-            <p class="meta">BIG Quick Response Unit, for BNPB · Lombok 2018, South Halmahera 2019</p>
-            <div class="fig-row">
-              <figure class="project-fig"><img width="1000" height="1415" src="assets/img/projects/quake_lombok.jpg" alt="Earthquake damage map of Dusun Mentareng, Obel-Obel, East Lombok, 2018" loading="lazy" data-zoom></figure>
-              <figure class="project-fig"><img width="1000" height="1412" src="assets/img/projects/quake_halmahera.jpg" alt="Earthquake damage map of Gane Dalam, South Halmahera, 2019" loading="lazy" data-zoom></figure>
-            </div>
-            <p>
-              Days after the 2018 Lombok and 2019 North Maluku earthquakes, our team flew multirotor UAVs over affected villages, built high-resolution
-              mosaics and combined them with field surveys to map damage building by building. In <strong>Obel-Obel, East Lombok</strong>, 129 of about
-              287 buildings were heavily damaged; in <strong>Gane Dalam, South Halmahera</strong>, 75 of about 353 were heavily and 109 lightly damaged.
-              I managed the UAV acquisition and mosaic production, and the maps went to the National Disaster Management Agency (BNPB) for evacuation
-              and recovery planning.
-            </p>
-            <p class="tags">UAV photogrammetry · damage assessment · disaster response</p>
-          </div>
-        </article>
-
-        <article class="project">
-          <div class="project-num">8.</div>
-          <div class="project-body">
             <h3>Bivariate mapping of air quality and deprivation in London</h3>
             <p class="meta">University College London · group project · 2024</p>
             <figure class="project-fig"><img width="1250" height="850" src="assets/img/projects/london_bivariate.jpg" alt="Bivariate map of air quality index and deprivation for London LSOAs" loading="lazy" data-zoom></figure>
@@ -226,6 +189,40 @@
             </p>
             <p class="links"><a href="https://github.com/fajrunwm/Cartography-Blog-2-"><i class="fa-brands fa-github"></i> Code (GitHub)</a></p>
             <p class="tags">R · bivariate choropleth · LAEI · IMD</p>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-num">7.</div>
+          <div class="project-body">
+            <h3>Cluster analysis of e-scooter accidents in London, 2018–2022</h3>
+            <p class="meta">University College London · 2023</p>
+            <figure class="project-fig"><img width="1570" height="391" src="assets/img/projects/escooter_lisa.jpg" alt="LISA cluster maps of e-scooter accidents by London ward with queen, rook and KNN weights" loading="lazy" data-zoom></figure>
+            <p>
+              Do e-scooter accidents cluster, or happen at random? I took the Department for Transport's road-accident records, kept the
+              <strong>2,532 e-scooter accidents</strong> inside Greater London and counted them for each of its 633 wards. Global <strong>Moran's I</strong>
+              is about 0.48 whether neighbours are defined by queen or rook contiguity or by the 8 nearest wards, so the pattern is clearly clustered.
+              Local <strong>LISA</strong> maps then show a stable high–high hotspot in central London, surrounded by low–low wards on the outskirts.
+              The workflow can be reused for mobility risk profiling and route safety analytics.
+            </p>
+            <p class="links"><a href="https://github.com/fajrunwm/escooter"><i class="fa-brands fa-github"></i> Code (GitHub)</a></p>
+            <p class="tags">Python · PySAL (esda, libpysal, splot) · Moran's I · LISA</p>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-num">8.</div>
+          <div class="project-body">
+            <h3>Sand dune health mapping in Parangtritis</h3>
+            <p class="meta">Parangtritis Geomaritime Science Park, Geospatial Information Agency (BIG) · 2017–2022</p>
+            <figure class="project-fig"><img width="1400" height="590" src="assets/img/projects/sand_dunes.jpg" alt="Condition of the Parangtritis sand dunes" loading="lazy" data-zoom></figure>
+            <p>
+              The Parangtritis dunes are among the few active barchan dunes in the tropics, threatened by land-use change and sand mining. I led their
+              monitoring and preservation: regular fixed-wing UAV photography with integrated ground control points, and dune health maps built from five
+              physical factors (aeolian landform variation, wind barriers, sand composition, grain size and sand transport). The framework supports
+              preservation led by the local government and the Yogyakarta Sultanate.
+            </p>
+            <p class="tags">UAV photogrammetry · GCP · remote sensing · GIS</p>
           </div>
         </article>
 
@@ -241,6 +238,26 @@
               ground, with marshals, water stations and medical points marked along the way.
             </p>
             <p class="tags">Field survey · UAV mosaic · event cartography</p>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-num">10.</div>
+          <div class="project-body">
+            <h3>Rapid UAV mapping of earthquake-affected settlements</h3>
+            <p class="meta">BIG Quick Response Unit, for BNPB · Lombok 2018, South Halmahera 2019</p>
+            <div class="fig-row">
+              <figure class="project-fig"><img width="1000" height="1415" src="assets/img/projects/quake_lombok.jpg" alt="Earthquake damage map of Dusun Mentareng, Obel-Obel, East Lombok, 2018" loading="lazy" data-zoom></figure>
+              <figure class="project-fig"><img width="1000" height="1412" src="assets/img/projects/quake_halmahera.jpg" alt="Earthquake damage map of Gane Dalam, South Halmahera, 2019" loading="lazy" data-zoom></figure>
+            </div>
+            <p>
+              Days after the 2018 Lombok and 2019 North Maluku earthquakes, our team flew multirotor UAVs over affected villages, built high-resolution
+              mosaics and combined them with field surveys to map damage building by building. In <strong>Obel-Obel, East Lombok</strong>, 129 of about
+              287 buildings were heavily damaged; in <strong>Gane Dalam, South Halmahera</strong>, 75 of about 353 were heavily and 109 lightly damaged.
+              I managed the UAV acquisition and mosaic production, and the maps went to the National Disaster Management Agency (BNPB) for evacuation
+              and recovery planning.
+            </p>
+            <p class="tags">UAV photogrammetry · damage assessment · disaster response</p>
           </div>
         </article>
       </div>
