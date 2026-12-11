@@ -98,6 +98,7 @@
             <p class="links">
               <a href="https://doi.org/10.1016/j.dib.2026.113048"><i class="fa-solid fa-file-lines"></i> Paper (Data in Brief)</a>
               <a href="https://doi.org/10.5281/zenodo.19456870"><i class="fa-solid fa-database"></i> Dataset (Zenodo)</a>
+              <a href="https://github.com/fajrunwm/Sinking-City"><i class="fa-brands fa-github"></i> Code (GitHub)</a>
             </p>
           </div>
         </article>
@@ -114,6 +115,7 @@
               informal settlements, comparing settlement, building and combined masks. The maps give local authorities evidence for targeting
               infrastructure investment and services in fast-growing peri-urban areas.
             </p>
+            <p class="links"><a href="https://github.com/fajrunwm/geog0105"><i class="fa-brands fa-github"></i> Code (GitHub)</a></p>
             <p class="tags">Python · PyTorch · U-Net · high-resolution imagery</p>
           </div>
         </article>
@@ -139,27 +141,35 @@
           <div class="project-body">
             <h3>Cluster analysis of e-scooter accidents in London, 2018–2022</h3>
             <p class="meta">University College London · 2023</p>
-            <figure class="project-fig narrow"><img width="770" height="475" src="assets/img/projects/escooter_lisa.jpg" alt="Local Moran's I of e-scooter accidents in London" loading="lazy" data-zoom></figure>
+            <figure class="project-fig"><img width="1570" height="391" src="assets/img/projects/escooter_lisa.jpg" alt="LISA cluster maps of e-scooter accidents by London ward with queen, rook and KNN weights" loading="lazy" data-zoom></figure>
             <p>
-              Do e-scooter accidents cluster, or happen at random? Using ward-level global <strong>Moran's I</strong> and local <strong>LISA</strong>,
-              the study found clear clusters of frequent accidents, with mobility-risk hotspots in the central wards. The workflow can be reused for
-              mobility risk profiling and route safety analytics.
+              Do e-scooter accidents cluster, or happen at random? I took the Department for Transport's road-accident records, kept the
+              <strong>2,532 e-scooter accidents</strong> inside Greater London and counted them for each of its 633 wards. Global <strong>Moran's I</strong>
+              is about 0.48 whether neighbours are defined by queen or rook contiguity or by the 8 nearest wards, so the pattern is clearly clustered.
+              Local <strong>LISA</strong> maps then show a stable high–high hotspot in central London, surrounded by low–low wards on the outskirts.
+              The workflow can be reused for mobility risk profiling and route safety analytics.
             </p>
-            <p class="tags">Python · PySAL (esda) · Moran's I · LISA</p>
+            <p class="links"><a href="https://github.com/fajrunwm/escooter"><i class="fa-brands fa-github"></i> Code (GitHub)</a></p>
+            <p class="tags">Python · PySAL (esda, libpysal, splot) · Moran's I · LISA</p>
           </div>
         </article>
 
         <article class="project">
           <div class="project-num">5.</div>
           <div class="project-body">
-            <h3>Street network connectivity and accessibility</h3>
+            <h3>Street network and café accessibility around UCL Bloomsbury</h3>
             <p class="meta">University College London · 2024</p>
-            <figure class="project-fig narrow"><img width="612" height="614" src="assets/img/projects/street_network.jpg" alt="Street network coloured by closeness centrality" loading="lazy" data-zoom></figure>
+            <div class="fig-row">
+              <figure class="project-fig"><img width="621" height="542" src="assets/img/projects/bloomsbury_closeness.jpg" alt="Cafés and the walking network around UCL Bloomsbury coloured by closeness centrality" loading="lazy" data-zoom></figure>
+              <figure class="project-fig"><img width="612" height="546" src="assets/img/projects/bloomsbury_betweenness.jpg" alt="Cafés and the walking network around UCL Bloomsbury coloured by betweenness centrality" loading="lazy" data-zoom></figure>
+            </div>
             <p>
-              A graph-based look at urban street topology. With OpenStreetMap, <strong>OSMnx</strong> and <strong>NetworkX</strong>, I computed betweenness
-              and closeness centrality for each street segment to show which streets carry the most through-movement and which places are easiest to reach,
-              a workflow that scales to ride-hailing, logistics and accessibility mapping.
+              A graph-based look at the walking network within 2 km of UCL's Bloomsbury campus. With OpenStreetMap, <strong>OSMnx</strong> and
+              <strong>NetworkX</strong>, I computed closeness and betweenness centrality for every street, compared them with where cafés cluster, and traced
+              the shortest walk from Oxford Circus to Euston to count the cafés along the way. The workflow scales to ride-hailing, logistics and
+              accessibility mapping.
             </p>
+            <p class="links"><a href="https://github.com/fajrunwm/london_network_analysis"><i class="fa-brands fa-github"></i> Code (GitHub)</a></p>
             <p class="tags">Python · OSMnx · NetworkX · GeoPandas</p>
           </div>
         </article>
@@ -207,8 +217,8 @@
           <div class="project-num">8.</div>
           <div class="project-body">
             <h3>Bivariate mapping of air quality and deprivation in London</h3>
-            <p class="meta">University College London · group project · 2023</p>
-            <figure class="project-fig"><img width="1250" height="777" src="assets/img/projects/london_bivariate.jpg" alt="Bivariate map of air quality index and deprivation for London LSOAs" loading="lazy" data-zoom></figure>
+            <p class="meta">University College London · group project · 2024</p>
+            <figure class="project-fig"><img width="1250" height="850" src="assets/img/projects/london_bivariate.jpg" alt="Bivariate map of air quality index and deprivation for London LSOAs" loading="lazy" data-zoom></figure>
             <p>
               Where does poor air meet deprivation? This bivariate map crosses the London Atmospheric Emissions Inventory 2016 air quality index with
               the Index of Multiple Deprivation 2019 for every LSOA. Central boroughs breathe the worst air, while deprivation is spread further out, so
