@@ -16,6 +16,19 @@ When adding an image, give the `<img>` its `width` and `height` so the page does
 
 The source for CV text is the private `fajrunwm/cv` repo.
 
+## Changing the CSS or JS
+
+GitHub Pages tells browsers to keep `style.css` and `main.js` for 10 minutes. A visitor can then get the new `index.html` with the old CSS, and the page looks broken. To stop that, `index.html` loads both files with a version number:
+
+```html
+<link rel="stylesheet" href="assets/css/style.css?v=20261211">
+<script src="assets/js/main.js?v=20261211"></script>
+```
+
+Whenever you change `style.css` or `main.js`, set `v=` in both lines to the date of the change (`YYYYMMDD`; add `b`, `c`… for a second change on the same day) and push the three files together. The `index.html` page itself can still be cached for up to 10 minutes, so wait that long or reload before judging a change on a phone.
+
+To update the CV PDF, build the web copy in the `fajrunwm/cv` repo (`py -3.13 scripts/build_academic.py --web`, then save it as PDF) and copy it over `assets/pdf/CV_Fajrun_Wahidil_Muharram.pdf`.
+
 ## Preview locally
 
 ```
